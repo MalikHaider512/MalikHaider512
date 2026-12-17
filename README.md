@@ -64,11 +64,6 @@ English · Urdu · Punjabi
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malikhaidera14@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MalikHaider512)
 
-## 📊 GitHub Stats
 
-![Haider's GitHub stats](https://github-readme-stats.vercel.app/api?username=MalikHaider512&show_icons=true&theme=radical)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MalikHaider512&layout=compact&theme=radical)
-
----
 
 ⭐ *Always shipping, always learning.*
